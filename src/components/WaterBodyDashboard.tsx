@@ -185,7 +185,7 @@ export function WaterBodyDashboard({ id }: { id: string }) {
                   formatter={(value: number) => [`${value}${chartMetric.unit ? ` ${chartMetric.unit}` : ''}`, chartMetric.label]}
                   labelFormatter={(label: string) => `Дата: ${label}`}
                 />
-                <Line type="monotone" dataKey="value" stroke="#1f6feb" strokeWidth={3} dot={{ r: 4 }} activeDot={{ r: 6 }} />
+                <Line type="monotone" dataKey="value" stroke="#d97bb5" strokeWidth={3} dot={{ r: 4 }} activeDot={{ r: 6 }} />
               </LineChart>
             </ResponsiveContainer>
           </div>
